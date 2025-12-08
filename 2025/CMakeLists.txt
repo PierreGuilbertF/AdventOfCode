@@ -17,3 +17,15 @@ add_executable(
 add_executable(
   Day4
   4/main.cpp)
+
+add_executable(
+  Day5
+  5/main.cpp)
+
+add_executable(
+  Day6
+  6/main.cpp)
+
+add_executable(
+  Day7
+  7/main.cpp)
